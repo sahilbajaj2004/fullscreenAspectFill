@@ -1,0 +1,16 @@
+{
+  "uuid": "fullscreen-aspect-fill@sahilbajaj",
+  "name": "Fullscreen Aspect Fill",
+  "description": "Eliminate black letterbox bars on 16:10 (and ultrawide) displays by cropping or stretching fullscreen windows with a single hotkey.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.fullscreen-aspect-fill",
+  "version": 1
+}

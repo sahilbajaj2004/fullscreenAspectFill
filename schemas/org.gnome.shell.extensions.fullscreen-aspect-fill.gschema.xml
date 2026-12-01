@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.fullscreen-aspect-fill" path="/org/gnome/shell/extensions/fullscreen-aspect-fill/">
+    <key name="toggle-shortcut" type="as">
+      <default>['&lt;Super&gt;z']</default>
+      <summary>Cycle fullscreen aspect mode</summary>
+      <description>Keyboard shortcut to cycle fullscreen aspect fill modes on the active fullscreen window.</description>
+    </key>
+    <key name="reset-shortcut" type="as">
+      <default>['&lt;Super&gt;&lt;Shift&gt;z']</default>
+      <summary>Reset fullscreen aspect mode</summary>
+      <description>Keyboard shortcut to reset the active fullscreen window back to normal.</description>
+    </key>
+    <key name="default-mode" type="s">
+      <default>'off'</default>
+      <summary>Default fullscreen mode</summary>
+      <description>Aspect mode automatically applied whenever a window enters fullscreen.</description>
+    </key>
+    <key name="custom-zoom" type="i">
+      <range min="100" max="200"/>
+      <default>111</default>
+      <summary>Custom zoom percentage</summary>
+      <description>Zoom percentage used when Custom Zoom mode is active.</description>
+    </key>
+    <key name="animate" type="b">
+      <default>true</default>
+      <summary>Smooth transitions</summary>
+      <description>Animate window scaling transitions when changing aspect mode.</description>
+    </key>
+    <key name="show-osd" type="b">
+      <default>true</default>
+      <summary>Show OSD indicator</summary>
+      <description>Display an on-screen notification when switching aspect modes.</description>
+    </key>
+    <key name="reveal-on-bottom-hover" type="b">
+      <default>true</default>
+      <summary>Reveal bottom controls on hover</summary>
+      <description>Temporarily restore 100% scale when moving the pointer to the bottom edge of a zoomed fullscreen window.</description>
+    </key>
+  </schema>
+</schemalist>
